@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz and Examination System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Quiz and Examination System</h1>
+    <p>Test Your Knowledge and Check Your Progress</p>
+</header>
+
+<!-- Home Page -->
+<div class="container" id="home">
+    <h2>Welcome!</h2>
+    <p>Welcome to our online quiz and examination platform.</p>
+    <button onclick="showAdmin()">Admin Login</button>
+    <button onclick="showStudent()">Student Login</button>
+</div>
+
+<!-- Admin Login -->
+<div class="container" id="admin" style="display:none;">
+    <h2>Admin Login</h2>
+
+    <input type="text" id="username" placeholder="Enter Username">
+    <br><br>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <br><br>
+
+    <button onclick="adminLogin()">Login</button>
+    <button onclick="goHome()">Back to Home</button>
+
+    <p id="message"></p>
+</div>
+
+<!-- Admin Dashboard -->
+<div class="container" id="adminDashboard" style="display:none;">
+    <h2>Admin Dashboard</h2>
+
+    <h3>Add New Question</h3>
+
+    <input type="text" id="newQuestion" placeholder="Enter Question">
+    <br><br>
+
+    <input type="text" id="option1" placeholder="Option 1">
+    <br><br>
+
+    <input type="text" id="option2" placeholder="Option 2">
+    <br><br>
+
+    <input type="text" id="option3" placeholder="Option 3">
+    <br><br>
+
+    <input type="text" id="correctAnswer" placeholder="Enter Correct Answer">
+    <br><br>
+
+    <button onclick="addQuestion()">Add Question</button>
+
+    <p id="adminMessage"></p>
+
+    <hr>
+
+    <h3>Student Results</h3>
+
+    <button onclick="showResults()">View Student Results</button>
+    <button onclick="goHome()">Back to Home</button>
+
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll Number</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody id="resultsTable"></tbody>
+    </table>
+
+    <p id="noResults"></p>
+</div>
+
+<!-- Student Login -->
+<div class="container" id="student" style="display:none;">
+    <h2>Student Login</h2>
+
+    <input type="text" id="studentName" placeholder="Enter Your Name">
+    <br><br>
+
+    <input type="text" id="rollNumber" placeholder="Enter Roll Number">
+    <br><br>
+
+    <button onclick="studentLogin()">Start Quiz</button>
+    <button onclick="goHome()">Back to Home</button>
+
+    <p id="studentMessage"></p>
+</div>
+
+<!-- Quiz Section -->
+<div class="container" id="quiz" style="display:none;">
+    <h2>Online Quiz</h2>
+
+    <p id="welcomeStudent"></p>
+
+    <div id="questionsArea"></div>
+
+    <br>
+
+    <button id="submitBtn" onclick="submitQuiz()">Submit Quiz</button>
+
+    <p id="result"></p>
+
+    <button onclick="goHome()">Back to Home</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
